@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: indian-catalog-stremio
+    runtime: node
+    plan: free
+    buildCommand: echo "no build needed"
+    startCommand: node server.js
+    envVars:
+      - key: TMDB_API_KEY
+        sync: false
+      - key: NODE_VERSION
+        value: "20"

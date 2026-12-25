@@ -1,0 +1,1 @@
+{"description":"Catalog-only Stremio/Nuvio addon: Indian (Hindi + Punjabi) movies and series via TMDB. No streams.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"stremio-indian-catalog","scripts":{"start":"node server.js","test":"node test/mock-test.js"},"type":"commonjs","version":"1.0.0"}
